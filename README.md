@@ -7,13 +7,13 @@ It combines a visual scene editor, a built-in Nim scripting environment, a UI bu
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/screenshot-home.jpg" width="250" />
-  <img src="screenshots/screenshot-script-editor.jpg" width="250" />
-  <img src="screenshots/screenshot-ui-builder.jpg" width="250" />
+  <img src="screenshot-home.jpg" width="250" />
+  <img src="screenshot-script-editor.jpg" width="250" />
+  <img src="screenshot-ui-builder.jpg" width="250" />
 </p>
 <p align="center">
-  <img src="screenshots/screenshot-play-test.jpg" width="250" />
-  <img src="screenshots/screenshot-native-sdk.jpg" width="250" />
+  <img src="screenshot-play-test.jpg" width="250" />
+  <img src="screenshot-native-sdk.jpg" width="250" />
 </p>
 
 ## Features
